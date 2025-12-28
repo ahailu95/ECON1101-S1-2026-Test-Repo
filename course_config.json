@@ -1,0 +1,36 @@
+{
+  "id": "",
+  "code": "ECON1101",
+  "name": "UWA Intro to Economics",
+  "semester": "S1 2026",
+  "version": "1.0.0",
+  "isAvailable": true,
+  "description": "A comprehensive introduction to economics",
+  "university": "UWA",
+  "school": "SAgE",
+  "instructor": "Art Hailu",
+  "contentRepoUrl": "https://github.com/ahailu95/ECON1101-S1-2026-Test-Repo",
+  "lessons": [
+    {
+      "lessonNo": 1,
+      "title": "Week 1",
+      "description": "Introduction",
+      "videos": [
+        {
+          "id": "l1_v0a5a",
+          "title": "",
+          "type": "video",
+          "url": ""
+        }
+      ],
+      "notebooks": [
+        {
+          "id": "l1_n4ac9",
+          "title": "",
+          "type": "notebook",
+          "url": ""
+        }
+      ]
+    }
+  ]
+}
